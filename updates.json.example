@@ -1,0 +1,9 @@
+{
+  "version": "2.1.0",
+  "published_at": "2026-12-12T18:00:00Z",
+  "release_notes": "What's new in 2.1.0:\n- Example release note line one\n- Example release note line two",
+  "download_url": "https://example.com/downloads/Browser2ONVIF-2.1.0-macOS.dmg",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "release_page_url": "https://example.com/releases/2.1.0",
+  "min_macos_version": "12.3"
+}

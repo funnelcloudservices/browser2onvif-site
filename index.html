@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser2ONVIF — Turn any webpage, Mac window, or display into a virtual ONVIF &amp; RTSP camera</title>
+<meta name="description" content="Browser2ONVIF turns webpages, Mac windows and displays into virtual ONVIF &amp; RTSP cameras with Apple VideoToolbox hardware encoding. Works with UniFi Protect, Blue Iris, Frigate, Synology, Scrypted and Home Assistant.">
+<meta name="theme-color" content="#0b1120">
+<meta property="og:title" content="Browser2ONVIF — virtual ONVIF &amp; RTSP cameras for macOS">
+<meta property="og:description" content="Drop live dashboards, flight radars, weather maps and apps straight into UniFi Protect, Blue Iris, Frigate and Synology.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/icon.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>
+(function(){try{var t=localStorage.getItem("b2o-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Browser2ONVIF home">
+      <img src="assets/icon-256.png" width="32" height="32" alt="">
+      <span>Browser2ONVIF</span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#nvrs">NVRs</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Toggle dark / light theme">
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-pill btn-primary" href="#download" data-download>Download Beta</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Free public beta · macOS 12.3+</p>
+    <h1>Turn any webpage, Mac window, or display into a virtual <span class="grad">ONVIF &amp; RTSP camera.</span></h1>
+    <p class="lead">Built for macOS with Apple VideoToolbox hardware encoding. Drop live dashboards, flight radars, weather maps, and apps straight into UniFi Protect, Blue Iris, Frigate, and Synology.</p>
+    <div class="cta">
+      <a class="btn btn-primary btn-lg" href="#download" data-download>Download Free Beta <small>(macOS 12.3+)</small></a>
+      <a class="btn btn-ghost btn-lg" href="#nvrs">See Supported NVRs</a>
+      <a class="btn btn-ghost btn-lg" href="https://github.com/funnelcloudservices/browser2onvif" data-github rel="noopener">View on GitHub</a>
+    </div>
+
+    <div class="showcase">
+      <div class="switcher" role="tablist" aria-label="Screenshot theme">
+        <button type="button" role="tab" id="shotDark" aria-selected="true" data-shot="dark">Dark UI</button>
+        <button type="button" role="tab" id="shotLight" aria-selected="false" data-shot="light">Light UI</button>
+      </div>
+      <figure class="window">
+        <div class="titlebar"><i></i><i></i><i></i><span>Browser2ONVIF — Cameras</span></div>
+        <picture id="heroShot">
+          <source id="heroWebp" type="image/webp" srcset="assets/cameras-dark.webp">
+          <img id="heroImg" src="assets/cameras-dark.png" width="2880" height="1300" alt="Browser2ONVIF Cameras tab showing virtual cameras with live previews" fetchpriority="high">
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="wrap">
+    <h2>Everything a virtual camera needs</h2>
+    <p class="sub">Capture it, encode it, publish it — as a real network camera your NVR already understands.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Webpages, Windows &amp; Displays</h3>
+        <p>Headless or visible Chromium capture for any URL, plus native macOS <code>ScreenCaptureKit</code> for app windows and whole displays.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div>
+        <h3>Apple Hardware Encoding</h3>
+        <p>Low-CPU <code>h264_videotoolbox</code> H.264 streams keep your Mac cool and quiet — even with several cameras running 24/7.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5l-6 5.5M12 11.5l6 5.5"/></svg></div>
+        <h3>Dedicated LAN IPs</h3>
+        <p>Each virtual camera appears as its own network camera on your LAN, with its own ONVIF device service and RTSP stream.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6a2 2 0 0 1 2 2v1H7V6a2 2 0 0 1 2-2z"/><rect x="5" y="7" width="14" height="14" rx="2"/><path d="M9 13l2 2 4-4"/></svg></div>
+        <h3>Built-in NVR Setup</h3>
+        <p>Ready-to-paste configs for UniFi Protect, Blue Iris, Frigate, Synology, Scrypted &amp; Home Assistant — one-click copy for every URL.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+        <h3>Private &amp; Local-First</h3>
+        <p>Zero cloud relays. Credentials live in the macOS Keychain, and the control UI listens on localhost only.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 19h16"/></svg></div>
+        <h3>Auto Update Checker</h3>
+        <p>Daily HTTPS update checks with SHA-256 verification of every <code>.dmg</code> download before you ever open it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- NVRS -->
+<section class="section alt" id="nvrs">
+  <div class="wrap">
+    <h2>Works with the NVR you already run</h2>
+    <p class="sub">Standard ONVIF + RTSP — if it speaks camera, Browser2ONVIF can talk to it.</p>
+    <ul class="nvrs">
+      <li><strong>UniFi Protect</strong><span>Third-party camera adoption</span></li>
+      <li><strong>Blue Iris</strong><span>Live camera matching</span></li>
+      <li><strong>Frigate</strong><span>Paste-ready YAML</span></li>
+      <li><strong>Synology Surveillance Station</strong><span>ONVIF device</span></li>
+      <li><strong>Scrypted</strong><span>ONVIF / RTSP</span></li>
+      <li><strong>Home Assistant</strong><span>Camera config snippet</span></li>
+      <li><strong>VLC / Generic ONVIF</strong><span>Any RTSP-capable player</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="screenshots">
+  <div class="wrap">
+    <h2>A native-feeling control panel</h2>
+    <p class="sub">Add cameras, tweak quality, and watch live logs — all from one clean window.</p>
+    <div class="tabs" role="tablist" aria-label="Screenshots">
+      <button type="button" role="tab" aria-selected="true" data-tab="cameras">Cameras</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="settings">Settings</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="logs">Live Logs</button>
+    </div>
+    <figure class="window tabpanel" data-panel="cameras">
+      <div class="titlebar"><i></i><i></i><i></i><span>Cameras</span></div>
+      <picture><source type="image/webp" srcset="assets/cameras-dark.webp"><img src="assets/cameras-dark.png" width="2880" height="1300" loading="lazy" alt="Cameras tab with live previews and per-camera controls"></picture>
+    </figure>
+    <figure class="window tabpanel" data-panel="settings" hidden>
+      <div class="titlebar"><i></i><i></i><i></i><span>Settings</span></div>
+      <picture><source type="image/webp" srcset="assets/settings-dark.webp"><img src="assets/settings-dark.png" width="2880" height="1800" loading="lazy" alt="Settings tab with ONVIF credentials, updates and network options"></picture>
+    </figure>
+    <figure class="window tabpanel" data-panel="logs" hidden>
+      <div class="titlebar"><i></i><i></i><i></i><span>Live Logs</span></div>
+      <picture><source type="image/webp" srcset="assets/logs-dark.webp"><img src="assets/logs-dark.png" width="2880" height="1800" loading="lazy" alt="Live Logs tab streaming encoder and ONVIF activity"></picture>
+    </figure>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section alt" id="pricing">
+  <div class="wrap">
+    <div class="beta-banner" id="download">
+      <div>
+        <span class="badge">Public Beta</span>
+        <h2>Free during Public Beta</h2>
+        <p>Beta builds run for 60 days, are fully unlocked, and exist so you can test, break things, and report bugs. Grab the latest build and tell us what you think.</p>
+      </div>
+      <div class="beta-actions">
+        <a class="btn btn-primary btn-lg" href="https://github.com/funnelcloudservices/browser2onvif/releases/latest" data-download rel="noopener">Download Free Beta</a>
+        <p class="fine">macOS 12.3+ · Apple Silicon &amp; Intel · <code>.dmg</code> with SHA-256 checksum</p>
+      </div>
+    </div>
+
+    <h2 class="mt">Planned pricing after beta</h2>
+    <p class="sub">A preview, not a bill — nothing below is enforced during the beta.</p>
+    <div class="plans">
+      <article class="plan">
+        <h3>Free</h3>
+        <p class="price">$0 <small>forever</small></p>
+        <ul>
+          <li>Up to 2 webpage cameras</li>
+          <li>Up to 720p</li>
+          <li>Generic ONVIF / RTSP URLs &amp; presets</li>
+          <li>14-day full Pro trial to start</li>
+        </ul>
+      </article>
+      <article class="plan pro">
+        <span class="ribbon">Planned</span>
+        <h3>Pro</h3>
+        <p class="price">One-time license <small>includes 1 year of updates</small></p>
+        <ul>
+          <li>Unlimited cameras</li>
+          <li>1080p / 4K VideoToolbox encoding</li>
+          <li>Mac Window &amp; Display capture</li>
+          <li>UniFi Protect &amp; Blue Iris sync</li>
+          <li>Keep using what you bought, no subscription</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <h2>Quick start &amp; FAQ</h2>
+    <details>
+      <summary>System requirements</summary>
+      <p>macOS 12.3 (Monterey) or later on Apple Silicon or Intel. Mac window and display capture use ScreenCaptureKit and ask for Screen Recording permission the first time you use them. Webpage capture needs Google Chrome or a Chromium-based browser installed.</p>
+    </details>
+    <details>
+      <summary>What are the default ONVIF username and password?</summary>
+      <p>The defaults are <code>admin</code> / <code>admin</code>. You can change them any time in <strong>Settings → ONVIF Camera Credentials</strong>; custom passwords are stored in the macOS Keychain.</p>
+    </details>
+    <details>
+      <summary>Why does a new camera take a few minutes to show up in UniFi Protect?</summary>
+      <p>After you add a camera, UniFi Protect has to discover the new ONVIF device and finish adoption on its own schedule. It can take a few minutes for the camera to appear — give it a little time before troubleshooting. The <strong>NVRs</strong> tab walks you through creating a local Protect user and API key.</p>
+    </details>
+    <details>
+      <summary>macOS says the app can’t be opened (unsigned beta)</summary>
+      <p>Beta builds aren’t notarized yet. Drag Browser2ONVIF to <strong>Applications</strong>, then <strong>right-click the app → Open → Open</strong> the first time. After that it launches normally.</p>
+    </details>
+    <details>
+      <summary>Does it send my streams or data to the cloud?</summary>
+      <p>No. Streams go from your Mac straight to your NVR over your LAN. The only outbound request the app makes on its own is the optional daily update check, which you can turn off in Settings.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-inner">
+    <div class="brand small"><img src="assets/icon-256.png" width="24" height="24" alt=""><span>Browser2ONVIF</span></div>
+    <nav aria-label="Footer">
+      <a href="#download" data-download>Download</a>
+      <a href="https://github.com/funnelcloudservices/browser2onvif/issues" data-issues rel="noopener">Report a Bug</a>
+      <a href="https://github.com/funnelcloudservices/browser2onvif/security/policy" data-security rel="noopener">Security Policy</a>
+    </nav>
+    <p class="copy">© <span id="year">2026</span> Browser2ONVIF. All rights reserved. ONVIF is a trademark of ONVIF, Inc.; UniFi Protect, Blue Iris, Frigate, Synology, Scrypted, Home Assistant and macOS are trademarks of their respective owners. Browser2ONVIF is not affiliated with them.</p>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
