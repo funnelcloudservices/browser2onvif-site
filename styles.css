@@ -131,12 +131,12 @@ h1{font-size:clamp(2rem,4.6vw,3.5rem);max-width:21em;margin:0 auto;font-weight:8
 .compare thead th{color:var(--head);font-size:1rem}
 .compare tbody th{color:var(--head);font-weight:600;white-space:nowrap}
 .compare td{color:var(--muted)}
-.tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal2);border:1px solid var(--teal);padding:2px 8px;border-radius:999px;vertical-align:middle}
+.tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal2);border:1px solid var(--teal);padding:2px 8px;border-radius:999px;vertical-align:middle;white-space:nowrap}
 .nvr-shot{margin-top:44px;text-align:center}
 .nvr-shot .tabs{display:inline-flex}
 
 /* downloads */
-.downloads{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:24px}
+.downloads{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
 .dl-card{background:var(--card);border:1px solid var(--card-b);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px}
 .dl-card:hover{border-color:var(--teal2)}
 .dl-head{display:flex;align-items:center;gap:14px}
@@ -176,6 +176,8 @@ details p:last-child{margin-bottom:20px}
 
 @media (max-width:960px){
   .grid,.flow{grid-template-columns:repeat(2,1fr)}
+  .downloads{grid-template-columns:repeat(2,1fr)}
+  .dl-soon{grid-column:1/-1}
   .beta-banner{flex-direction:column;align-items:center}
   .beta-actions{text-align:left}
 }
@@ -193,4 +195,14 @@ details p:last-child{margin-bottom:20px}
   .titlebar span{font-size:.7rem}
   .btn-lg{width:100%}
 }
+.hero-note{margin:18px 0 0;color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;text-align:center}
+.alpha-notice{display:flex;gap:16px;align-items:flex-start;margin-top:24px;padding:22px 26px;border-radius:18px;border:1px solid var(--card-b);border-left:4px solid var(--teal2);background:var(--card)}
+.alpha-notice svg{width:26px;height:26px;flex-shrink:0;margin-top:2px;fill:none;stroke:var(--teal2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.alpha-notice h3{margin:0 0 6px;font-size:1.05rem;color:var(--head)}
+.alpha-notice p{margin:0 0 8px;color:var(--muted)}
+.alpha-notice p:last-child{margin-bottom:0}
+.table-note{margin:16px 0 0;color:var(--muted);font-size:.92rem;text-align:center}
+.table-note .tag{margin:0 6px}
+.dl-soon{border-style:dashed}
+.btn.is-disabled{opacity:.6;cursor:not-allowed;pointer-events:none;justify-content:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
