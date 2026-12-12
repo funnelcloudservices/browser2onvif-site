@@ -209,3 +209,9 @@ details p:last-child{margin-bottom:20px}
 .dl-card li code{word-break:break-all}
 .btn.is-disabled{opacity:.6;cursor:not-allowed;pointer-events:none;justify-content:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Example feeds showcase + hero inline links */
+.section.examples{padding-top:24px}
+.lead a{color:var(--teal2);font-weight:500;border-bottom:1px solid rgba(45,212,191,.35);transition:border-color .15s,color .15s}
+.lead a:hover,.lead a:focus-visible{color:var(--head);border-bottom-color:var(--teal2);text-decoration:none}
+.lead a em{font-style:italic}
