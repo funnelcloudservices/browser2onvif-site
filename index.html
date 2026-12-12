@@ -47,13 +47,13 @@
 <!-- HERO -->
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow"><span class="dot"></span> Early Alpha Build · macOS &amp; Windows · lightly tested</p>
+    <p class="eyebrow"><span class="dot"></span> Early Alpha Build · macOS, Windows &amp; Docker · lightly tested</p>
     <h1>Turn any webpage, app window, or display into a virtual <span class="grad">ONVIF &amp; RTSP camera.</span></h1>
     <p class="lead">Native on macOS and Windows with hardware encoding — Apple VideoToolbox on the Mac; NVIDIA NVENC, Intel Quick Sync, or AMD AMF on the PC. Drop live dashboards, flight radars, weather maps, and apps straight into UniFi Protect, Blue Iris, Frigate, and Synology.</p>
     <ul class="platforms" aria-label="Supported platforms">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M1.5 19.5h21"/></svg><span><strong>macOS 13+</strong> Apple Silicon &amp; Intel · <em>Alpha</em></span></li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span><strong>Windows 10/11</strong> x64 · <em>Alpha</em></span></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="11" width="20" height="7" rx="2"/><rect x="5" y="7" width="3" height="3"/><rect x="9" y="7" width="3" height="3"/><rect x="13" y="7" width="3" height="3"/><rect x="9" y="3" width="3" height="3"/></svg><span><strong>Docker</strong> Linux &amp; Unraid · <em>Coming soon</em></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="11" width="20" height="7" rx="2"/><rect x="5" y="7" width="3" height="3"/><rect x="9" y="7" width="3" height="3"/><rect x="13" y="7" width="3" height="3"/><rect x="9" y="3" width="3" height="3"/></svg><span><strong>Docker &amp; Unraid</strong> amd64 · arm64 · <em>Alpha</em></span></li>
     </ul>
     <div class="cta">
       <a class="btn btn-primary btn-lg" href="#download" data-download>Download Free Alpha <small>(macOS &amp; Windows)</small></a>
@@ -142,7 +142,7 @@
         </tbody>
       </table>
     </div>
-    <p class="table-note"><strong>Docker</strong> <span class="tag">In progress</span> A Linux container for Unraid, Proxmox, and homelab servers is being built now — webpage capture only, with macvlan or host networking for per-camera IPs.</p>
+    <p class="table-note"><strong>Docker &amp; Unraid</strong> <span class="tag">Alpha</span> A Linux container for Unraid, Proxmox, and homelab servers is now available (amd64 &amp; arm64) — webpage capture only, with macvlan, Unraid <code>br0</code>, or host networking for per-camera IPs. See the <a href="https://github.com/funnelcloudservices/browser2onvif/blob/main/docs/DOCKER.md" rel="noopener">Docker &amp; Unraid guide</a>.</p>
   </div>
 </section>
 
@@ -231,7 +231,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg>
       <div>
         <h3 id="alphaNoticeTitle">Alpha notice — please read</h3>
-        <p>This is an <strong>early, lightly tested Alpha Build</strong>. Expect rough edges, bugs, and breaking changes between builds. macOS has the most real-world testing so far; Windows is brand new, and Docker is still in progress.</p>
+        <p>This is an <strong>early, lightly tested Alpha Build</strong>. Expect rough edges, bugs, and breaking changes between builds. macOS has the most real-world testing so far; Windows and Docker &amp; Unraid are brand new.</p>
         <p>Found a bug or have an idea? Please <a href="https://github.com/funnelcloudservices/browser2onvif/issues" data-issues rel="noopener">open an issue on GitHub</a> — every report helps.</p>
       </div>
     </aside>
@@ -248,11 +248,14 @@
         <a class="btn btn-primary btn-lg" href="https://github.com/funnelcloudservices/browser2onvif/releases/latest" data-download data-platform="windows" rel="noopener">Windows Alpha <small>(.exe)</small></a>
         <p class="fine">Alpha build · newest platform, least tested</p>
       </article>
-      <article class="dl-card dl-soon">
-        <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="11" width="20" height="7" rx="2"/><rect x="5" y="7" width="3" height="3"/><rect x="9" y="7" width="3" height="3"/><rect x="13" y="7" width="3" height="3"/><rect x="9" y="3" width="3" height="3"/></svg><div><h3>Docker</h3><p>Linux, Unraid &amp; homelab servers</p></div><span class="tag">In progress</span></div>
-        <ul><li>Webpage capture only (no desktop capture)</li><li>macvlan or host networking for per-camera IPs</li><li>amd64 &amp; arm64 images planned on GHCR</li></ul>
-        <span class="btn btn-ghost btn-lg is-disabled" aria-disabled="true">Coming soon</span>
-        <p class="fine">Not downloadable yet — follow along on GitHub</p>
+      <article class="dl-card">
+        <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="11" width="20" height="7" rx="2"/><rect x="5" y="7" width="3" height="3"/><rect x="9" y="7" width="3" height="3"/><rect x="13" y="7" width="3" height="3"/><rect x="9" y="3" width="3" height="3"/></svg><div><h3>Docker &amp; Unraid</h3><p>Linux, Unraid &amp; homelab servers</p></div><span class="tag">Alpha</span></div>
+        <ul><li>Webpage capture only (no desktop capture)</li><li>macvlan / Unraid <code>br0</code> for per-camera IPs (UniFi Protect)</li><li>Image <code>ghcr.io/funnelcloudservices/browser2onvif:alpha</code> (<code>amd64</code> / <code>arm64</code>)</li></ul>
+        <div class="dl-btns">
+          <a class="btn btn-primary btn-lg" href="https://github.com/funnelcloudservices/browser2onvif/blob/main/docs/DOCKER.md" rel="noopener">Docker &amp; Unraid Guide</a>
+          <a class="btn btn-ghost btn-lg" href="https://raw.githubusercontent.com/funnelcloudservices/browser2onvif/main/unraid/browser2onvif.xml" rel="noopener">Unraid Template <small>(.xml)</small></a>
+        </div>
+        <p class="fine">Alpha build · <code>docker pull ghcr.io/funnelcloudservices/browser2onvif:alpha</code></p>
       </article>
     </div>
 
@@ -326,7 +329,7 @@
     </details>
     <details id="faq-docker">
       <summary>Is there a Docker version?</summary>
-      <p>It’s in progress. A Linux container for Unraid, Proxmox, and other homelab servers is being built now. It will be webpage capture only and use macvlan or host networking to give each camera its own LAN IP. It isn’t downloadable yet.</p>
+      <p>Yes — Docker &amp; Unraid is available as an Alpha. The multi-arch image (<code>ghcr.io/funnelcloudservices/browser2onvif:alpha</code>, <code>amd64</code> and <code>arm64</code>) and a ready-made Unraid template are on GitHub; see the <a href="https://github.com/funnelcloudservices/browser2onvif/blob/main/docs/DOCKER.md" rel="noopener">Docker &amp; Unraid guide</a>. It is webpage capture only (no desktop window capture) and uses macvlan or Unraid <code>br0</code> to give each camera its own LAN IP for UniFi Protect.</p>
     </details>
     <details>
       <summary>Does it send my streams or data to the cloud?</summary>

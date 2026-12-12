@@ -177,7 +177,7 @@ details p:last-child{margin-bottom:20px}
 @media (max-width:960px){
   .grid,.flow{grid-template-columns:repeat(2,1fr)}
   .downloads{grid-template-columns:repeat(2,1fr)}
-  .dl-soon{grid-column:1/-1}
+  .downloads .dl-card:nth-child(3){grid-column:1/-1}
   .beta-banner{flex-direction:column;align-items:center}
   .beta-actions{text-align:left}
 }
@@ -203,6 +203,9 @@ details p:last-child{margin-bottom:20px}
 .alpha-notice p:last-child{margin-bottom:0}
 .table-note{margin:16px 0 0;color:var(--muted);font-size:.92rem;text-align:center}
 .table-note .tag{margin:0 6px}
-.dl-soon{border-style:dashed}
+.dl-btns{display:grid;gap:10px;margin-top:auto}
+.dl-btns .btn{margin-top:0;justify-content:center}
+.dl-card .fine code{word-break:break-all;font-size:.78rem}
+.dl-card li code{word-break:break-all}
 .btn.is-disabled{opacity:.6;cursor:not-allowed;pointer-events:none;justify-content:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
