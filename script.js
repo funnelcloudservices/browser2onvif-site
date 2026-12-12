@@ -17,7 +17,7 @@
   var dl = CONFIG.downloadUrl || CONFIG.repo + "/releases/latest";
   $$("[data-download]").forEach(function (a) {
     // Hero/nav buttons scroll to the beta banner; the banner button itself opens the release.
-    if (a.closest(".beta-banner")) a.href = dl;
+    if (a.closest(".downloads")) a.href = dl;
   });
   $$("[data-github]").forEach(function (a) { a.href = CONFIG.repo; });
   $$("[data-issues]").forEach(function (a) { a.href = CONFIG.repo + "/issues"; });
@@ -42,7 +42,7 @@
     var img = $("#heroImg"), webp = $("#heroWebp");
     if (!img) return;
     webp.srcset = "assets/cameras-" + mode + ".webp";
-    img.src = "assets/cameras-" + mode + ".png";
+    img.src = "assets/cameras-" + mode + ".gif";
     $$("[data-shot]").forEach(function (b) { b.setAttribute("aria-selected", String(b.getAttribute("data-shot") === mode)); });
   }
 
@@ -51,18 +51,24 @@
   $$("[data-shot]").forEach(function (b) { b.addEventListener("click", function () { setShot(b.getAttribute("data-shot"), true); }); });
   applyTheme(currentTheme(), false);
 
-  // ---- Gallery tabs ----
-  var tabs = $$("[data-tab]");
-  function selectTab(name) {
-    tabs.forEach(function (t) { t.setAttribute("aria-selected", String(t.getAttribute("data-tab") === name)); });
-    $$("[data-panel]").forEach(function (p) { p.hidden = p.getAttribute("data-panel") !== name; });
-  }
-  tabs.forEach(function (t, i) {
-    t.addEventListener("click", function () { selectTab(t.getAttribute("data-tab")); });
-    t.addEventListener("keydown", function (e) {
-      var n = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
-      if (!n) return;
-      var next = tabs[(i + n + tabs.length) % tabs.length]; next.focus(); selectTab(next.getAttribute("data-tab"));
+  // ---- Screenshot tab groups (gallery + NVRs) ----
+  $$('[role="tablist"][data-group]').forEach(function (list) {
+    var tabs = $$("[data-tab]", list);
+    var scope = list.parentElement;
+    function selectTab(name) {
+      tabs.forEach(function (t) { t.setAttribute("aria-selected", String(t.getAttribute("data-tab") === name)); });
+      tabs.forEach(function (t) {
+        var p = $('[data-panel="' + t.getAttribute("data-tab") + '"]', scope);
+        if (p) p.hidden = t.getAttribute("data-tab") !== name;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { selectTab(t.getAttribute("data-tab")); });
+      t.addEventListener("keydown", function (e) {
+        var n = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        if (!n) return;
+        var next = tabs[(i + n + tabs.length) % tabs.length]; next.focus(); selectTab(next.getAttribute("data-tab"));
+      });
     });
   });
 
