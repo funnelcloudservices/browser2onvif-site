@@ -359,6 +359,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <summary>macOS or Windows warns the app is from an unknown developer</summary>
       <p>Alpha builds aren’t notarized / code-signed for every platform yet. On macOS (Sequoia and newer), drag Browser2ONVIF to <strong>Applications</strong>, open it once and click <strong>Done</strong> (not Move to Trash), then go to <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong> — or run <code>xattr -dr com.apple.quarantine /Applications/Browser2ONVIF.app</code> in Terminal. On Windows, if SmartScreen appears, click <strong>More info → Run anyway</strong>. After that it launches normally.</p>
     </details>
+    <details id="faq-screen-recording">
+      <summary>macOS says “Screen Recording permission is not granted” after an update</summary>
+      <p>Alpha builds are ad-hoc signed (not yet signed with an Apple Developer ID certificate), so each update gets a new code signature, and macOS keeps the Screen Recording toggle tied to the old build — turning it off and on again won’t fix it. Quit Browser2ONVIF, open <strong>System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording</strong>, select <strong>Browser2ONVIF</strong> and click the <strong>−</strong> (minus) button to remove the stale entry — or run <code>tccutil reset ScreenCapture com.browser2onvif.app</code> in Terminal. Then reopen Browser2ONVIF and grant Screen Recording again (or click <strong>+</strong> and add <code>/Applications/Browser2ONVIF.app</code>), and quit and reopen once more if macOS asks.</p>
+      <p>Only App Window and Display cameras need Screen Recording — webpage cameras don’t. Once builds are Developer ID signed, macOS will keep this permission across updates automatically.</p>
+    </details>
     <details id="faq-alpha">
       <summary>What does “Alpha Build” mean?</summary>
       <p>Browser2ONVIF is early and lightly tested. Alpha builds are free, fully unlocked, and expire after 30 days so everyone moves to the newest build. Expect bugs and breaking changes — please <a href="https://github.com/funnelcloudservices/browser2onvif/issues" data-issues rel="noopener">report issues on GitHub</a>.</p>
