@@ -357,7 +357,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </details>
     <details>
       <summary>macOS or Windows warns the app is from an unknown developer</summary>
-      <p>Alpha builds aren’t notarized / code-signed for every platform yet. On macOS, drag Browser2ONVIF to <strong>Applications</strong>, then <strong>right-click the app → Open → Open</strong> the first time. On Windows, if SmartScreen appears, click <strong>More info → Run anyway</strong>. After that it launches normally.</p>
+      <p>Alpha builds aren’t notarized / code-signed for every platform yet. On macOS (Sequoia and newer), drag Browser2ONVIF to <strong>Applications</strong>, open it once and click <strong>Done</strong> (not Move to Trash), then go to <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong> — or run <code>xattr -dr com.apple.quarantine /Applications/Browser2ONVIF.app</code> in Terminal. On Windows, if SmartScreen appears, click <strong>More info → Run anyway</strong>. After that it launches normally.</p>
     </details>
     <details id="faq-alpha">
       <summary>What does “Alpha Build” mean?</summary>
