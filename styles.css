@@ -196,11 +196,11 @@ details p:last-child{margin-bottom:20px}
   .btn-lg{width:100%}
 }
 .hero-note{margin:18px 0 0;color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;text-align:center}
-.alpha-notice{display:flex;gap:16px;align-items:flex-start;margin-top:24px;padding:22px 26px;border-radius:18px;border:1px solid var(--card-b);border-left:4px solid var(--teal2);background:var(--card)}
-.alpha-notice svg{width:26px;height:26px;flex-shrink:0;margin-top:2px;fill:none;stroke:var(--teal2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.alpha-notice h3{margin:0 0 6px;font-size:1.05rem;color:var(--head)}
-.alpha-notice p{margin:0 0 8px;color:var(--muted)}
-.alpha-notice p:last-child{margin-bottom:0}
+.beta-notice{display:flex;gap:16px;align-items:flex-start;margin-top:24px;padding:22px 26px;border-radius:18px;border:1px solid var(--card-b);border-left:4px solid var(--teal2);background:var(--card)}
+.beta-notice svg{width:26px;height:26px;flex-shrink:0;margin-top:2px;fill:none;stroke:var(--teal2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.beta-notice h3{margin:0 0 6px;font-size:1.05rem;color:var(--head)}
+.beta-notice p{margin:0 0 8px;color:var(--muted)}
+.beta-notice p:last-child{margin-bottom:0}
 .table-note{margin:16px 0 0;color:var(--muted);font-size:.92rem;text-align:center}
 .table-note .tag{margin:0 6px}
 .dl-btns{display:grid;gap:10px;margin-top:auto}
