@@ -136,7 +136,8 @@ h1{font-size:clamp(2rem,4.6vw,3.5rem);max-width:21em;margin:0 auto;font-weight:8
 .nvr-shot .tabs{display:inline-flex}
 
 /* downloads */
-.downloads{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:24px;max-width:920px;margin-inline:auto}
+.downloads{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.downloads .dl-linux{grid-column:1/-1}
 .dl-card{background:var(--card);border:1px solid var(--card-b);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px}
 .dl-card:hover{border-color:var(--teal2)}
 .dl-head{display:flex;align-items:center;gap:14px}
@@ -177,6 +178,7 @@ details p:last-child{margin-bottom:20px}
 @media (max-width:960px){
   .grid,.flow{grid-template-columns:repeat(2,1fr)}
   .downloads{grid-template-columns:repeat(2,1fr)}
+  .downloads .dl-card:nth-child(3){grid-column:1/-1}
   .beta-banner{flex-direction:column;align-items:center}
   .beta-actions{text-align:left}
 }
@@ -219,3 +221,10 @@ details p:last-child{margin-bottom:20px}
 .dl-cmd code{background:none;padding:0;font-size:inherit}
 .dl-card .dl-cmd + .dl-btns{margin-top:0}
 .dl-card code.nw{word-break:normal;overflow-wrap:normal;white-space:nowrap}
+/* full-width bare-metal Linux row under macOS / Windows / Docker */
+@media (min-width:961px){
+  .dl-linux ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px}
+  .dl-linux .dl-cmd{font-size:.8rem;white-space:nowrap;text-align:center;padding:14px 18px}
+  .dl-linux .dl-btns{justify-items:center}
+  .dl-linux .dl-btns .btn{min-width:280px;padding-inline:32px}
+}

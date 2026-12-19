@@ -286,15 +286,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="fine">Beta build · newest platform, least tested · code signing on the <a href="#faq-signing">roadmap</a></p>
       </article>
       <article class="dl-card">
-        <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m6.5 9 3 3-3 3"/><path d="M12.5 15h5"/></svg><div><h3>Linux (Bare Metal)</h3><p>One-line <code>systemd</code> installer</p></div><span class="tag">Beta</span></div>
-        <ul><li>Debian / Ubuntu, Fedora / RHEL / Rocky / Alma, and Arch (<code>amd64</code> &amp; <code>arm64</code>)</li><li>Installs to <code class="nw">/opt/browser2onvif</code> with a <code>systemd</code> service; upgrades keep your data in <code class="nw">/var/lib/browser2onvif</code></li><li>Remove it later with <code class="nw">--uninstall</code> (keeps data) or <code class="nw">--uninstall --purge</code></li></ul>
-        <pre class="dl-cmd"><code>curl -fsSL https://raw.githubusercontent.com/<wbr>funnelcloudservices/<wbr>browser2onvif/main/<wbr>install.sh | sudo bash</code></pre>
-        <div class="dl-btns">
-          <a class="btn btn-ghost btn-lg" href="https://github.com/funnelcloudservices/browser2onvif/releases/latest" rel="noopener">Releases &amp; Checksums</a>
-        </div>
-        <p class="fine">Beta build · each release also publishes <a href="https://github.com/funnelcloudservices/browser2onvif/releases/latest/download/install.sh" rel="noopener"><code class="nw">install.sh</code></a> + <a href="https://github.com/funnelcloudservices/browser2onvif/releases/latest/download/install.sh.sha256" rel="noopener"><code class="nw">install.sh.sha256</code></a> with a GitHub Build Provenance attestation</p>
-      </article>
-      <article class="dl-card">
         <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="11" width="20" height="7" rx="2"/><rect x="5" y="7" width="3" height="3"/><rect x="9" y="7" width="3" height="3"/><rect x="13" y="7" width="3" height="3"/><rect x="9" y="3" width="3" height="3"/></svg><div><h3>Docker &amp; Unraid</h3><p>Linux, Unraid &amp; homelab servers</p></div><span class="tag">Beta</span></div>
         <ul><li>Webpage capture only (no desktop capture)</li><li>macvlan / Unraid <code>br0</code> for per-camera IPs (UniFi Protect)</li><li>Image <code>ghcr.io/funnelcloudservices/browser2onvif:beta</code> (<code>amd64</code> / <code>arm64</code>)</li></ul>
         <div class="dl-btns">
@@ -302,6 +293,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a class="btn btn-ghost btn-lg" href="https://raw.githubusercontent.com/funnelcloudservices/browser2onvif/main/unraid/browser2onvif.xml" rel="noopener">Unraid Template <small>(.xml)</small></a>
         </div>
         <p class="fine">Beta build · <code>docker pull ghcr.io/funnelcloudservices/browser2onvif:beta</code></p>
+      </article>
+      <article class="dl-card dl-linux">
+        <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m6.5 9 3 3-3 3"/><path d="M12.5 15h5"/></svg><div><h3>Linux (Bare Metal)</h3><p>One-line <code>systemd</code> installer</p></div><span class="tag">Beta</span></div>
+        <ul><li>Debian / Ubuntu, Fedora / RHEL / Rocky / Alma, and Arch (<code>amd64</code> &amp; <code>arm64</code>)</li><li>Installs to <code class="nw">/opt/browser2onvif</code> with a <code>systemd</code> service; upgrades keep your data in <code class="nw">/var/lib/browser2onvif</code></li><li>Remove it later with <code class="nw">--uninstall</code> (keeps data) or <code class="nw">--uninstall --purge</code></li></ul>
+        <pre class="dl-cmd"><code>curl -fsSL https://raw.githubusercontent.com/<wbr>funnelcloudservices/<wbr>browser2onvif/main/<wbr>install.sh | sudo bash</code></pre>
+        <div class="dl-btns">
+          <a class="btn btn-ghost btn-lg" href="https://github.com/funnelcloudservices/browser2onvif/releases/latest" rel="noopener">Releases &amp; Checksums</a>
+        </div>
+        <p class="fine">Beta build · each release also publishes <a href="https://github.com/funnelcloudservices/browser2onvif/releases/latest/download/install.sh" rel="noopener"><code class="nw">install.sh</code></a> + <a href="https://github.com/funnelcloudservices/browser2onvif/releases/latest/download/install.sh.sha256" rel="noopener"><code class="nw">install.sh.sha256</code></a> with a GitHub Build Provenance attestation</p>
       </article>
     </div>
 
